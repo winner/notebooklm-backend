@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  notebooklm-api:
+    restart: always
+    environment:
+      - DEBUG=false
+      - POSTGRES_SSLMODE=require
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
+        max-file: "5"
